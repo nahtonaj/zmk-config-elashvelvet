@@ -2,11 +2,12 @@
 
 #define BASE 0
 #define BASE_MAC 1
-#define FUN 2
-#define NAV 3
-#define MED 4
-#define SCROLL 5
-#define SCROLL_MAC 6
+#define GAMING 2
+#define FUN 3
+#define NAV 4
+#define MED 5
+#define SCROLL 6
+#define SCROLL_MAC 7
 
 #include <zephyr/dt-bindings/input/input-event-codes.h>
 #include <input/processors.dtsi>
@@ -131,6 +132,16 @@
             sensor-bindings = <&enc_mscroll_mac>;
         };
 
+        GAMING {
+            label = "GAMING";
+            bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans         &trans
+&trans  &kp A   &kp S   &kp D   &kp F   &trans  &trans  &trans  &kp J   &kp K   &kp L   &kp SEMICOLON  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans         &trans
+        &trans  &trans  &trans  &kp SPACE  &trans          &trans  &trans  &trans  &trans  &trans
+            >;
+        };
+
         FUN {
             label = "FUN";
             bindings = <
@@ -159,7 +170,7 @@
             label = "MED";
             bindings = <
 &bt BT_CLR    &bt BT_SEL 0    &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4  &trans  &trans            &trans        &trans        &trans                &trans                &trans
-&out OUT_TOG  &studio_unlock  &trans        &trans        &trans        &df DF_INC    &trans  &kp C_PREV        &kp C_VOL_DN  &kp C_VOL_UP  &kp C_NEXT            &trans                &trans
+&out OUT_TOG  &studio_unlock  &trans        &trans        &tog GAMING   &df DF_INC    &trans  &kp C_PREV        &kp C_VOL_DN  &kp C_VOL_UP  &kp C_NEXT            &trans                &trans
 &bootloader   &trans          &trans        &trans        &trans        &trans        &trans  &trans            &trans        &trans        &trans                &trans                &bootloader
               &trans          &trans        &trans        &trans        &trans                &kp C_PLAY_PAUSE  &trans        &trans        &kp C_BRIGHTNESS_DEC  &kp C_BRIGHTNESS_INC
             >;
