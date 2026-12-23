@@ -111,7 +111,7 @@
         BASE {
             label = "BASE";
             bindings = <
-&kp GRAVE      &kp N1                &kp N2              &kp N3              &kp N4                &kp N5                               &kp N6         &kp N7                     &kp N8               &kp N9               &kp N0                         &kp DEL
+&kp GRAVE      &kp N1                &kp N2              &kp N3              &kp N4                &kp N5                               &kp N6         &kp N7                     &kp N8               &kp N9               &kp N0                         &kp MINUS
 &lt NAV TAB    &kp Q                 &kp W               &kp E               &kp R                 &kp T                   &mkp LCLK            &kp Y          &kp U                      &kp I                &kp O                &kp P                          &kp BSLH
 &mt LCTRL ESC  &lh_pht LEFT_SHIFT A  &lh_pht LEFT_GUI S  &lh_pht LEFT_ALT D  &lh_pht LCTRL F       &kp G                   &lt_mkp SCROLL MCLK  &kp H          &rh_pht RCTRL J            &rh_pht RIGHT_ALT K  &rh_pht RIGHT_GUI L  &rh_pht RIGHT_SHIFT SEMICOLON  &kp SQT
 &kp LSHFT      &kp Z                 &kp X               &kp C               &kp V                 &lt_bt MED B            &mkp RCLK            &kp N          &kp M                      &kp COMMA            &kp DOT              &kp FSLH                       &kp RSHFT
